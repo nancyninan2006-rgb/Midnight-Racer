@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --bg-charcoal: #0B0812;
+  --bg-plum: #160E24;
+  --accent-burgundy: #C0265E;
+  --accent-neon-rose: #FF2E7E;
+  --accent-violet: #8B5CF6;
+  --accent-lilac: #D8B4FE;
+  --accent-gold: #FBBF24;
+  --accent-cyan: #38BDF8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-charcoal);
+    color: #F5EFFC;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+  }
+}
+
+.font-racing {
+  font-family: 'Chakra Petch', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.neon-panel {
+  background: rgba(16, 10, 26, 0.72);
+  border: 1px solid rgba(216, 180, 254, 0.18);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.75);
+}
+
+.drive-btn {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 90ms ease, background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.drive-btn:active,
+.drive-btn.is-pressed {
+  transform: scale(0.94);
+}
+
+@keyframes modalPop {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-pop {
+  animation: modalPop 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes pulseSoft {
+  0%, 100% { opacity: 0.78; }
+  50% { opacity: 1; }
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-pop,
+  .animate-pulse-soft {
+    animation-duration: 0.01ms !important;
+  }
+}

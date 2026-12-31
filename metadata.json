@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Pairs",
+  "description": "A sleek dark memory-matching puzzle game in deep violet, burgundy, and charcoal black with glowing icons, escalating levels, combo bonuses, 3D card flips, and synthesized Web Audio chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
